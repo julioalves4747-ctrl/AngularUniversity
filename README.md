@@ -26,12 +26,17 @@ O objetivo é aplicar os conceitos estudados: Componentes, Serviços, Interfaces
 - **Tela de favoritos:** Universidades favoritas salvas localmente
 - **Tela sobre:** Informações do projeto e desenvolvedor
 
-## 🖼️ Telas do projeto
-### Tela 1: Pesquisa por país
-![Tela 1](img1.png)
+## Telas do Aplicativo
 
-### Tela 2: Lista de universidades  
-![Tela 2](img2.png)
+### Tela Inicial
+![Tela de Busca](img1.png.jpeg)
 
-### Tela 3: Favoritos
-![Tela 3](img3.png)
+### Busca por País - Brasil
+![Resultado Brasil](img2.png.jpeg)
+
+### Busca por País - Canadá  
+![Resultado Canadá](img3.png.jpeg)
+
+## Status das Funcionalidades
+- ✅ Buscar universidades por país via API pública
+- 🚧 Sistema de Favoritos - Em desenvolvimento
