@@ -1,0 +1,36 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>
+      Buscar Universidades
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-item>
+    <ion-input
+      label="País"
+      labelPlacement="floating"
+      placeholder="Digite: Brazil, United States..."
+      [(ngModel)]="country">
+    </ion-input>
+  </ion-item>
+
+  <ion-button expand="block" class="ion-margin-top" (click)="search()" [disabled]="isLoading">
+    {{ isLoading? 'Buscando...' : 'Buscar' }}
+  </ion-button>
+
+  <ion-list class="ion-margin-top" *ngIf="universities.length > 0">
+    <ion-item *ngFor="let uni of universities">
+      <ion-label>
+        <h2>{{ uni.name }}</h2>
+        <p>{{ uni['state-province'] }}</p>
+        <a href="{{uni.web_pages[0]}}" target="_blank">{{ uni.web_pages[0] }}</a>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+
+  <div *ngIf="!isLoading && universities.length === 0 && country!== ''" class="ion-text-center ion-margin-top">
+    <ion-text color="medium">Nenhuma universidade encontrada</ion-text>
+  </div>
+</ion-content>
